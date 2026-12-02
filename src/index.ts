@@ -23,7 +23,7 @@ export interface Env {
   TELEGRAM_CHAT_ID?: string;
 }
 
-const GITHUB_PAGES_PREFIX = "https://kevinmartins84.github.io";
+const GITHUB_PAGES_PREFIX = "https://abhitelugutechgames.github.io";
 
 function jsonResponse(body: unknown, init: ResponseInit = {}, extraHeaders: HeadersInit = {}): Response {
   const headers = new Headers(init.headers);
